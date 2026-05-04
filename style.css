@@ -1,0 +1,297 @@
+@media (max-width:768px) {
+  .navbar{
+    flex-direction: column;
+    text-align: center;
+  }
+  .nav-links{
+    display: block;
+    margin: 10px 0;
+  }
+  .nav-links a{
+    flex-direction: column;
+    text-align: center;
+  }
+  .homepage{
+    flex-direction: column;
+  }
+}
+*{ 
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box
+}
+body{
+    background-color: rgb(31, 32, 36);    
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.navbar{ 
+background-color: rgb(7, 7, 7);
+color: rgb(255, 255,255);
+padding: 20px 5%;
+position: static;
+width: 100%;
+margin-top: 0px;
+left: 0%
+display flex; 
+justify-content: space-between;
+align-items: center;
+display: block;
+}
+.nav-links{
+    display: flex;
+    gap: 70px;
+    transition: color 0.5s ease-out;
+}
+.nav-links a{
+    color: rgb(68, 66, 64);
+    text-decoration: none;
+    font-size: 25px;
+    transition: color 0.5s ease-out;
+}
+.homepage{
+    display:flex;
+    gap: 70px;
+    padding: 75;
+    margin: 200px;
+}
+.hero-content{
+font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.hero-content h1{
+font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 70px;
+}
+.hero-content h6{
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-size: 15px
+}
+.hero-btn{
+    background-color: rgb(64, 96, 102) ;
+    color:white;
+    padding: 5px 10px;
+    border:none;
+    border-radius: 100px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-family: cursive;
+}
+.things{
+    display:flex;
+    gap: 70px;
+    padding: 75;
+    margin: 200px;
+}
+.flex-item{
+position: relative;
+  overflow: hidden;
+  text-align: center;
+  font-family: cursive;
+  margin-right: 100px;
+  padding: 5px;
+}
+.flex-item h3{
+  position: relative;
+  overflow: hidden;
+  text-align: center;
+  font-family: cursive;
+  margin-bottom: 0px;
+  color: rgb(0, 0, 0);
+}
+  .flex-item h4{
+color: white;
+font-family:Georgia, 'Times New Roman', Times, serif ;
+  }
+.flex{
+background-color: rgb(0, 0, 0);    
+font-family:cursive;
+position: relative;
+height: 45px;
+text-align: center;
+}
+.resu{
+    position: relative;
+  overflow: hidden;
+  text-align: center;
+  font-family: cursive;
+  margin-right: 100px;
+  padding: 10px;
+  font-size: 20px;
+}
+.use{
+position: relative;
+  overflow: hidden;
+  text-align: left;
+  margin-right: 100px;
+}
+.text{
+   font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.user{
+  text-align: center;
+font-family: Georgia, 'Times New Roman', Times, serif;
+font-size: 50px;
+padding: 10px;
+margin-top: 250px;
+}
+.words{
+    padding: 0px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-align: center;
+    padding: 10px;
+    font-size: 30px;
+}
+.ers{
+     position: relative;
+  overflow: hidden;
+  text-align: left;
+  font-family: cursive;
+  margin-right: 100px;
+  font-size: 20px;
+}
+.wrds{
+     padding: 0px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-align: left;
+}
+.reus{
+     text-align: left;
+  font-family: cursive;
+  margin-right: 100px;
+  font-size: 20px;
+   text-align: center;
+}
+.sen{
+padding: 0px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-align:left;
+    font-size: 20px;
+}
+.kills{
+    position: relative;
+  overflow: hidden;
+  text-align: center;
+  font-family: cursive;
+  margin-right: 100px;
+  font-size: 20px;
+}
+.sills{
+position: relative;
+  overflow: hidden;
+  text-align: center;
+  margin-right: 100px;
+}
+.cert{
+  position: relative;
+  overflow: hidden;
+  text-align: center;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  margin-right: 100px;
+  padding: 5px;
+}
+.certi{
+    position: relative;
+  overflow: hidden;
+  text-align: center;
+  font-family: cursive;
+  margin-bottom: 0px;
+  color: rgb(0, 0, 0);
+}
+.erti{
+   color: white;
+font-family:Georgia, 'Times New Roman', Times, serif ; text-align:center;
+}
+.res{
+text-align: center;
+font-family: Georgia, 'Times New Roman', Times, serif;
+font-size: 30px;
+}
+.myy{
+  text-align: center;
+font-family: cursive;
+font-size: 20px;
+}
+.fil{
+  padding: 20px;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  text-align: center;
+}
+.lang{
+  padding : 20px;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  text-align: left;
+}
+.sem{
+  font-family: cursive;
+  font-size: 20px;
+  text-align: center;
+}
+.nar{
+  padding: 20px;
+  margin-top: 80px;
+}
+.ran{
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  text-align: center;
+  font-size: 25px;
+}
+.spo{
+   font-family: cursive;
+  font-size: 20px;
+  text-align: center;
+}
+.post{
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  text-align: left;
+  font-size: 25px;
+}
+.tos{
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  text-align: center;
+  font-size: 25px;
+}
+.tact{
+  font-family: cursive;
+  text-align: center;
+  font-size: 30px;
+  padding:  10px;
+  margin-top: 100px;
+}
+.con{
+   font-family: Georgia, 'Times New Roman', Times, serif;
+  text-align: center;
+  font-size: 17px;
+  padding: 10px;
+  color: aliceblue;
+}
+.fill{
+  text-align: center;
+  font-size: 17px;
+  color:aliceblue;
+  padding: 50px
+}
+.med{
+  text-align: center;
+  font-size: 30px;
+font-family: cursive;
+margin-top: 300px;
+}
+.call{
+  text-align: center;
+  font-size: 20px;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  transition: ease-in-out;
+}
+.ning{
+  text-align: center;
+  color: rgb(41, 66, 105);
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  font-size: 100px;
+  margin-top: 100px;
+}
+.ome{
+  text-align: left;
+  font-size: 20px;
+  font-family: cursive;
+  transition: ease-in;
+  padding-left: 1200px;
+}
